@@ -62,29 +62,22 @@ window.SITE = {
   ],
 
   /* ----- Publications (newest first) ------------------------------------ */
-  publications: [
-    {
+    publications: [
+{
       title:   "Flight: A Mechanised Semantics for a Subset of Fortran",
       authors: "Chinmayi Baramashetru, Nikolaus Huber, Dominic Orchard",
       venue:   "Submitted to OOPSLA, 2027",
       tag:     "Under submission",
       links:   {},
     },
-    {
+{
       title:   "Time-Bounded Consent for Active Objects",
       authors: "Chinmayi Baramashetru, Paola Giannini, S. Lizeth Tapia Tarifa",
       venue:   "Submitted to ECOOP, 2027",
       tag:     "Under submission",
       links:   {},
     },
-    {
-      title:   "Formal Specification and Boundary Objects: A Two-Layered Approach to GDPR Specification",
-      authors: "Chinmayi Prabhu Baramashetru",
-      venue:   "ISoLA, 2026",
-      tag:     "Conference",
-      links:   {},
-    },
-    {
+{
       title:   "GEV: Statically Correct and Programmable Knowledge Graph Updates",
       authors: "Eduard Kamburjan, Shqiponja Ahmetaj, Chinmayi Prabhu Baramashetru, Paolo Pareti",
       venue:   "IJCAI, 2026",
