@@ -62,7 +62,7 @@ window.SITE = {
   ],
 
   /* ----- Publications (newest first) ------------------------------------ */
-    publications: [
+      publications: [
 {
       title:   "Flight: A Mechanised Semantics for a Subset of Fortran",
       authors: "Chinmayi Baramashetru, Nikolaus Huber, Dominic Orchard",
